@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_443569_two.ArrayFn</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description/>
+        <mobile_callable>false</mobile_callable>
+        <name>ArrayFn</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var ArrayFn = Class.create();
+ArrayFn.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+	ax: function(){
+		return false;
+	},
+    type: 'ArrayFn'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-04-17 19:13:23</sys_created_on>
+        <sys_id>ce2f31f5c3900310b6a1b91ed40131ac</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_name>ArrayFn</sys_name>
+        <sys_package display_value="Two" source="x_443569_two">1804d2fac3c00310b6a1b91ed401312c</sys_package>
+        <sys_policy>read</sys_policy>
+        <sys_scope display_value="Two">1804d2fac3c00310b6a1b91ed401312c</sys_scope>
+        <sys_update_name>sys_script_include_ce2f31f5c3900310b6a1b91ed40131ac</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-04-17 19:36:16</sys_updated_on>
+    </sys_script_include>
+</record_update>
